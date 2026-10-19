@@ -1,7 +1,12 @@
+- title: "Invited Talk"
+  location: "Sooth Labs"
+  month: "Oct."
+  year: 2026
+
 - title: "GQS PhD Colloquium"
   location: "Citadel"
   month: "May"
-  year: 2025
+  year: 2026
 
 # - title: "Neo: Generalizing Confusion Matrix Visualization to Hierarchical and Multi-Output Labels"
 #   location: "ACM Conference on Human Factors in Computing Systems"
