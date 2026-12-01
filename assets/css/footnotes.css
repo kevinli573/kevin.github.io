@@ -1,0 +1,39 @@
+.footnote-marker {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0 0.15em;
+  color: #357edd;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footnote-marker:hover, .footnote-marker:focus-visible {
+  text-decoration: underline;
+}
+
+.footnote-preview {
+  position: fixed;
+  inset: auto 0;
+  width: min(704px, calc(100% - 2rem));
+  max-height: 50vh;
+  margin: 0 auto;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px 14px;
+  background: #fff;
+  color: #414141;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.footnote-preview > :first-child { margin-top: 0; }
+.footnote-preview > :last-child { margin-bottom: 0; }
+
+@media print {
+  .footnote-preview { display: none !important; }
+}

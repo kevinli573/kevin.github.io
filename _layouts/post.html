@@ -13,6 +13,11 @@ layout: default
 </p>
 {{ content }}
 
+{% if content contains 'class="footnote"' %}
+  <link rel="stylesheet" href="{{ '/assets/css/footnotes.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/footnotes.js' | relative_url }}"></script>
+{% endif %}
+
 <script>
   window.MathJax = {
     startup: { elements: ['main'] },
