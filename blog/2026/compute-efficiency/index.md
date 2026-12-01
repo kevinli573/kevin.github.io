@@ -5,7 +5,7 @@ description: Academic architecture research in the age of scaling.
 author: Kevin Y. Li
 author_url: https://www.kevinyli.com
 affiliation: CMU
-date: 2026-10-27
+date: 2026-12-01
 permalink: /blog/2026/compute-efficiency/
 canonical_url: https://www.kevinyli.com/blog/2026/compute-efficiency/
 unlisted: true
