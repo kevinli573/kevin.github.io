@@ -1,0 +1,18 @@
+.ripple-blog {
+  margin: 1.5rem 0 2rem;
+  min-width: 0;
+}
+.ripple-blog .ripple-chart,
+.ripple-blog .ripple-chart-switcher {
+  --rc-fg: #414141;
+  --rc-muted: #647080;
+  --rc-bg: #ffffff;
+  --rc-grid: #dddddd;
+  --rc-popover: #ffffff;
+  --rc-final-color: #0b2a5b;
+}
+.ripple-blog .ripple-chart h2 {
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border: 0;
+}

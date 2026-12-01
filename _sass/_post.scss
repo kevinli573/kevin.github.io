@@ -1,0 +1,51 @@
+.blog-post {
+  padding: 1.5rem 0 3rem;
+  line-height: 1.65;
+
+  > * { min-width: 0; }
+
+  .post-title {
+    line-height: 1.12;
+    margin-bottom: 0;
+    color: $title-color;
+  }
+
+  .post-description {
+    margin: 0.5rem 0;
+    font-size: 1.25rem;
+  }
+
+  .post-byline {
+    margin: 0.5rem 0 1.5rem;
+    color: $gray;
+  }
+
+  .post-toc {
+    padding: 1rem 0;
+    margin-bottom: 1rem;
+    border-top: 1px solid $border-color;
+    border-bottom: 1px solid $border-color;
+
+    > :first-child { margin-top: 0; }
+    > :last-child { margin-bottom: 0; }
+    ul { padding-left: 1.4rem; }
+  }
+
+  details {
+    border-left: 3px solid $border-color;
+    margin: 0.75rem 0;
+    padding-left: 1rem;
+  }
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  > .ripple-blog { grid-column: middle; }
+  > blockquote { padding-right: 1rem; }
+  > h2 { margin-top: 1.75rem; }
+  ol { padding-left: 1.6rem; }
+  .post-references, .footnotes { overflow-wrap: anywhere; }
+  mjx-container[display="true"] { overflow-x: auto; }
+}

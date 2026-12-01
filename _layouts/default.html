@@ -3,7 +3,7 @@
   {% include head.html %}
   <body>
     {% include header.html %}
-    <main>
+    <main{% if page.layout == 'post' %} class="blog-post"{% endif %}>
       {{ content }}
     </main>
     {% include footer.html %}

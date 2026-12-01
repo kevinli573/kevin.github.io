@@ -5,14 +5,22 @@
 
   <!-- Enable responsiveness on mobile devices -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% if page.unlisted %}<meta name="robots" content="noindex">{% endif %}
 
   <!-- Share card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@kevinyli_" />
   <meta name="twitter:creator" content="@kevinyli_" />
+  {% if page.layout == 'post' %}
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="{{ page.canonical_url | default: page.url | absolute_url | escape }}" />
+  <meta property="og:title" content="{{ page.title | escape }}" />
+  <meta property="og:description" content="{{ page.description | escape }}" />
+  {% else %}
   <meta property="og:url" content="https://kevinyli.com/" />
   <meta property="og:title" content="Kevin Li" />
   <meta property="og:description" content="Kevin Li's website." />
+  {% endif %}
 
   <title>
     {% if page.title == "Home" %}
