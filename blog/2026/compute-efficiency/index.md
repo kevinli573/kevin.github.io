@@ -6,8 +6,8 @@ author: Kevin Y. Li
 author_url: https://www.kevinyli.com
 affiliation: CMU
 date: 2026-10-27
-permalink: /blog/2026/kevin-scaling/
-canonical_url: https://www.kevinyli.com/blog/2026/kevin-scaling/
+permalink: /blog/2026/compute-efficiency/
+canonical_url: https://www.kevinyli.com/blog/2026/compute-efficiency/
 unlisted: true
 sitemap: false
 ---
@@ -116,7 +116,7 @@ However, a positive CE that declines with compute would be a cause for concern, 
 Let's look at a real-life example of CE (not to be confused with cross-entropy!) in action.
 Here is the scaling plot from Ricursive's Ripple-65B release \[[9](#ref-ricursive2026ripple)\].
 
-![Scaling curves of Ripple ladders on dolma_stack.]({{ '/assets/img/2026-10-27-kevin-scaling/ricursive_scaling.png' | relative_url }})
+![Scaling curves of Ripple ladders on dolma_stack.]({{ '/assets/img/2026-10-27-compute-efficiency/ricursive_scaling.png' | relative_url }})
 
 In the figure, we see a variant of compute efficiency at work.
 Instead of determining the amount of compute required by the baseline to reach the *Final* Ripple point, here it is inverted where it is estimating the amount of compute it would take the *Final* Ripple recipe to reach the baseline performance.
