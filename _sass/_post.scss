@@ -47,5 +47,8 @@
   > h2 { margin-top: 1.75rem; }
   ol { padding-left: 1.6rem; }
   .post-references, .footnotes { overflow-wrap: anywhere; }
-  mjx-container[display="true"] { overflow-x: auto; }
+  mjx-container[display="true"] {
+    overflow-x: auto;
+    > mjx-assistive-mml { max-height: 100%; }
+  }
 }
