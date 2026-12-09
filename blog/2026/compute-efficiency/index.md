@@ -5,7 +5,7 @@ description: Academic architecture research in the age of scaling.
 author: Kevin Y. Li
 author_url: https://www.kevinyli.com
 affiliation: CMU
-date: 2026-12-01
+date: 2026-12-07
 permalink: /blog/2026/compute-efficiency/
 canonical_url: https://www.kevinyli.com/blog/2026/compute-efficiency/
 unlisted: true
@@ -296,7 +296,7 @@ I'm unsure what modeling research both in industry and in academia will look lik
 But, a conversation is needed more than ever to define the balance and role of academia in the age of scaling to ensure academic research can still be impactful instead of being relegated to a novelty.
 
 ### Acknowledgements
-Huge thanks to [Albert Gu](https://x.com/_albertgu), [Aditya Kusupati](https://adityakusupati.com), [Sasha Rush](https://rush-nlp.com), and [Michael Zhang](https://michaelzhang.xyz) (ordering based on last name) for their feedback on this blog.
+Huge thanks to [Albert Gu](https://x.com/_albertgu), [Aditya Kusupati](https://adityakusupati.com), [Sasha Rush](https://rush-nlp.com), [Dan Zhang](https://x.com/DZhang50), [Michael Zhang](https://michaelzhang.xyz) (ordering based on last name) for their feedback on this blog.
 
 ## References
 {:.no_toc}
